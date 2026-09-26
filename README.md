@@ -1,10 +1,12 @@
 # AI Studio
 
-AI development environment for prototyping, testing, and evaluating LLM-powered applications.
+A concept for an AI development environment for prototyping, testing, and evaluating LLM-powered applications.
+
+> **Status: concept and roadmap only.** The public repository currently contains this README. No application code, runnable demo, or evaluation results have been published here.
 
 ## Vision
 
-AI Studio is designed as a unified workspace where you can:
+The proposed workspace would support:
 
 - Experiment with LLM prompts and model configurations
 - Evaluate and compare model outputs across providers
@@ -14,7 +16,7 @@ AI Studio is designed as a unified workspace where you can:
 
 ## Status
 
-Early development. The repository currently contains research notes, prompt experiments, and foundational scaffolding. Active work is in progress.
+The features and stack below are plans, not implemented capabilities. For an implementation-focused document retrieval project, see [RAGent](https://github.com/SurajSongara/RAGent), which documents its own working features and remaining work.
 
 ## Planned Features
 
